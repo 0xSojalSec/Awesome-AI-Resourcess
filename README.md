@@ -1,5 +1,8 @@
 # Awesome-AI-Resourcess
 
+<img width="1456" height="816" alt="ai-in-library1" src="https://github.com/user-attachments/assets/8c15c544-f6c9-42c1-9b00-eb9356c736a0" />
+
+
 # Table of Contents
 
 <!-- MarkdownTOC depth=4 -->
